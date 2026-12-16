@@ -34,7 +34,4 @@ Thumbs.db
 .idea/
 *.suo
 *.sw?
-.env
-.env.*
-.env.local
-.env.production
+config.bat
